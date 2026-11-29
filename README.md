@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&random=false&width=500&lines=Hi+there%F0%9F%91%8B%2C+I'm+Artem.)](https://git.io/typing-svg)
 
-<h3 align="center">Flutter Developer with Full-Stack Experience</h3>
+<h3 align="center">Mobile Developer with Full-Stack Experience</h3>
 
 ---
 
