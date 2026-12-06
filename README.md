@@ -123,6 +123,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [Finamp](https://github.com/finamp-app/finamp) — a music player for streaming your Jellyfin library and downloading tracks for offline listening.
 - [Bloc](https://github.com/felangel/bloc) — a state management library for Dart and Flutter apps.
 - [flutter_slidable](https://github.com/letsar/flutter_slidable) — a Flutter package that lets users swipe list items to reveal actions.
+- [ProxyPin](https://github.com/wanghongenpin/proxypin) — a cross-platform tool for capturing and inspecting HTTP and HTTPS traffic.
 
 ---
 
