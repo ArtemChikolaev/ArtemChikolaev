@@ -126,6 +126,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [ProxyPin](https://github.com/wanghongenpin/proxypin) — a cross-platform tool for capturing and inspecting HTTP and HTTPS traffic.
 - [Flutter website](https://github.com/flutter/website) — the official Flutter website, documentation, and blog.
 - [Kazumi](https://github.com/Predidit/Kazumi) — a cross-platform anime streaming app built with Flutter.
+- [Obtainium](https://github.com/ImranR98/Obtainium) — a tool for installing and updating Android apps directly from their release pages.
 
 ---
 
