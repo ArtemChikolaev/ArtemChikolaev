@@ -128,6 +128,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [Kazumi](https://github.com/Predidit/Kazumi) — a cross-platform anime streaming app built with Flutter.
 - [Obtainium](https://github.com/ImranR98/Obtainium) — a tool for installing and updating Android apps directly from their release pages.
 - [Anx Reader](https://github.com/Anxcye/anx-reader) — an ebook reader with customizable text styles and paragraph spacing.
+- [Dart Frog](https://github.com/dart-frog-dev/dart_frog) — a Dart framework for building HTTP APIs and backend services.
 
 ---
 
