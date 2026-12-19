@@ -134,6 +134,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [Image](https://github.com/brendan-duncan/image) — a Dart library for decoding, transforming and encoding images.
 - [Mason](https://github.com/felangel/mason) — a Dart toolkit for generating code from reusable templates.
 - [Dart HTTP](https://github.com/dart-lang/http) — a collection of Dart libraries for HTTP clients and protocol parsing.
+- [get_it](https://github.com/flutter-it/get_it) — a service locator for managing dependencies and their lifetimes in Dart and Flutter.
 
 ---
 
