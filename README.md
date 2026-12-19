@@ -135,6 +135,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [Mason](https://github.com/felangel/mason) — a Dart toolkit for generating code from reusable templates.
 - [Dart HTTP](https://github.com/dart-lang/http) — a collection of Dart libraries for HTTP clients and protocol parsing.
 - [get_it](https://github.com/flutter-it/get_it) — a service locator for managing dependencies and their lifetimes in Dart and Flutter.
+- [extended_image](https://github.com/fluttercandies/extended_image) — a Flutter image widget with caching, zooming and editing tools.
 
 ---
 
