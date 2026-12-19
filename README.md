@@ -132,6 +132,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [KitchenOwl](https://github.com/TomBursch/kitchenowl) — a grocery list and recipe manager for shared households.
 - [Kelivo](https://github.com/Chevey339/kelivo) — a cross-platform chat client for multiple AI providers.
 - [Image](https://github.com/brendan-duncan/image) — a Dart library for decoding, transforming and encoding images.
+- [Mason](https://github.com/felangel/mason) — a Dart toolkit for generating code from reusable templates.
 
 ---
 
