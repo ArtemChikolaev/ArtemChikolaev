@@ -131,6 +131,7 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 - [Dart Frog](https://github.com/dart-frog-dev/dart_frog) — a Dart framework for building HTTP APIs and backend services.
 - [KitchenOwl](https://github.com/TomBursch/kitchenowl) — a grocery list and recipe manager for shared households.
 - [Kelivo](https://github.com/Chevey339/kelivo) — a cross-platform chat client for multiple AI providers.
+- [Image](https://github.com/brendan-duncan/image) — a Dart library for decoding, transforming and encoding images.
 
 ---
 
