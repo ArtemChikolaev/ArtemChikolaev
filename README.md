@@ -80,6 +80,14 @@
 
 # 🛠️ Personal projects
 
+### DevHarbor
+
+A native macOS app for tracking disk usage and freeing up space. Compare folder snapshots to see which files grew after a build or SDK update. Review build caches, simulators and Docker images before choosing what to remove.
+
+**Stack:** Swift 6 · SwiftUI · macOS 14+
+
+[Repository](https://github.com/ArtemChikolaev/DevHarbor) · [Download for macOS](https://github.com/ArtemChikolaev/DevHarbor/releases/latest)
+
 ### Birka
 
 A personal finance tracker for people with accounts in several currencies. Import a bank statement and see monthly totals at Bank of Russia exchange rates. The Flutter app and Jaspr website share a Dart core and store records on the device with Drift and SQLite.
