@@ -163,5 +163,5 @@ An isometric pixel-art action roguelike in development. Switch between three lam
 
 * Email: [chikolaev.av1@gmail.com](mailto:chikolaev.av1@gmail.com)
 * Telegram: [@ar_0000000](https://t.me/ar_0000000)
-* GitHub: [ArtemChikolaev](https://github.com/ArtemChikolaev)
-* LinkedIn: [Artem Chikolaev](https://www.linkedin.com/in/artem-chikolaev-6421ba420)
+* GitHub: [ArtemDev](https://github.com/ArtemChikolaev)
+* LinkedIn: [ArtemDev](https://www.linkedin.com/in/artem-chikolaev-6421ba420)
